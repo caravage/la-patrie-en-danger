@@ -62,7 +62,7 @@ INITIAL_CONTROL['Marseille'] = SC
 
 # Influences lues sur les pions (Toulon -> region de Marseille)
 INFLUENCE = {
-    'barbaroux': {'Marseille', 'Paris', 'Brest'}, 'barere': {'Paris', 'Marseille'},
+    'barbaroux': {'Marseille', 'Paris', 'Brest'}, 'barere': {'Paris', 'Toulouse'},
     'barnave': {'Nimes', 'Marseille'}, 'barras': {'Paris', 'Marseille'},
     'billaud_varenne': {'Marseille', 'Paris', 'Brest'}, 'boissy_danglas': {'Nimes', 'Clermont'},
     'brissot': {'Paris', 'Rouen'}, 'cadoudal': {'Nantes', 'Brest', 'Caen'},
